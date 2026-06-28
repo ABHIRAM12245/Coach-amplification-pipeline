@@ -1,0 +1,30 @@
+Analyze the following coaching session transcript and body language signals (Total Duration: {duration}).
+
+TRANSCRIPT & BODY LANGUAGE:
+{transcript_block}
+
+TASK:
+Identify the {max_highlights} most impactful moments for a vertical highlight reel.
+Each highlight must be {min_duration} to {max_duration} seconds long.
+The selected highlights should collectively tell a coherent story if possible: Beginning -> Problem -> Exploration -> Coach Intervention -> Breakthrough -> Resolution.
+
+REQUIREMENTS:
+1. Use the exact decimal second values shown in [Xs] markers for timestamps.
+2. Highlights must NOT overlap.
+3. Assign an impact_score from 1-10 to each highlight (10 being the most profound coaching moment).
+4. Provide a compelling title.
+5. Provide a short explanation (clip explanation) detailing exactly WHY this clip was selected and the coaching value it provides.
+
+Return ONLY this complete JSON object:
+{{
+  "highlights": [
+    {{
+      "title": "Short, compelling title",
+      "start_seconds": 0.0,
+      "end_seconds": 0.0,
+      "moment_type": "Breakthrough",
+      "clip_explanation": "Why this moment is worth sharing (be specific about the coaching value, referencing transcript and body language if applicable)",
+      "impact_score": 8
+    }}
+  ]
+}}

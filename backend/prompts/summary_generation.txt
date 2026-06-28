@@ -1,0 +1,23 @@
+Analyze the following coaching session transcript and body language signals (Total Duration: {duration}).
+
+TRANSCRIPT & BODY LANGUAGE:
+{transcript_block}
+
+TASK:
+1. Generate a comprehensive 2-3 paragraph Session Summary of the main challenges, key insights, and outcomes of the session.
+2. Identify 3-5 Key Themes discussed.
+3. Generate a Timestamp Report detailing the 5-7 most important transitions or distinct topics discussed in the session, with accurate start and end times.
+
+Return ONLY this complete JSON object:
+{{
+  "summary": "2-3 paragraph summary...",
+  "key_themes": ["Theme 1", "Theme 2", "Theme 3"],
+  "timestamp_report": [
+    {{
+      "topic": "Brief topic name",
+      "start_seconds": 0.0,
+      "end_seconds": 120.0,
+      "description": "What was discussed during this segment."
+    }}
+  ]
+}}

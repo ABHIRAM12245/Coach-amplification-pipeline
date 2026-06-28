@@ -1,0 +1,54 @@
+You are composing a polished vertical coaching highlight reel.
+
+SESSION DURATION: {duration}
+TARGET REEL LENGTH: {reel_min}-{reel_max} seconds
+
+SESSION SUMMARY:
+{summary}
+
+KEY THEMES:
+{key_themes}
+
+TIMESTAMP REPORT:
+{timestamp_report}
+
+HIGHLIGHT CANDIDATES:
+{highlight_candidates}
+
+TASK:
+Build one intentional reel plan that demonstrates the coach's value.
+
+The reel should feel edited as a story, not stitched from top scores.
+Prefer this arc when the available moments support it:
+Problem -> Exploration -> Coach Intervention -> Breakthrough -> Resolution
+
+COMPOSITION RULES:
+1. Select only from the provided highlight candidates.
+2. Keep the total selected duration between {reel_min} and {reel_max} seconds when enough candidate material exists.
+3. Remove redundant clips even if they scored highly.
+4. Preserve continuity so a viewer can understand the transformation.
+5. Conversation reasoning is more important than body language.
+6. Use body language only as supporting evidence when the candidate already has strong coaching value.
+7. Give every selected clip a narrative_role and transition_note.
+8. Keep each clip's start_seconds and end_seconds from the selected candidate. Do not invent new timestamps.
+9. The final order may differ from chronological order only when it improves story clarity.
+
+Return ONLY this complete JSON object:
+{{
+  "reel_title": "Short reel title",
+  "reel_summary": "One sentence describing the transformation shown by the reel.",
+  "composition_strategy": "Briefly explain why this sequence tells the best story.",
+  "selected_clips": [
+    {{
+      "source_index": 1,
+      "title": "Short, compelling title",
+      "start_seconds": 0.0,
+      "end_seconds": 0.0,
+      "moment_type": "Breakthrough",
+      "narrative_role": "Breakthrough",
+      "transition_note": "How this clip moves the story forward.",
+      "clip_explanation": "Why this clip was chosen and what coaching value it demonstrates.",
+      "impact_score": 8
+    }}
+  ]
+}}

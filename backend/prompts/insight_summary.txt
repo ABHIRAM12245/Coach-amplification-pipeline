@@ -1,0 +1,23 @@
+Create session-level written deliverables from this structured coaching insight store.
+
+SESSION DURATION: {duration}
+
+INSIGHT STORE:
+{insight_store}
+
+TASK:
+Generate a concise session summary, key themes, and timestamp report using only the structured insights.
+
+Return ONLY this JSON object:
+{{
+  "summary": "2-3 paragraph summary of the client challenge, coaching work, insights, and outcome.",
+  "key_themes": ["Theme 1", "Theme 2", "Theme 3"],
+  "timestamp_report": [
+    {{
+      "topic": "Brief topic name",
+      "start_seconds": 0.0,
+      "end_seconds": 120.0,
+      "description": "What happened in this stage of the conversation."
+    }}
+  ]
+}}

@@ -1,0 +1,23 @@
+# Web framework
+fastapi==0.111.0
+uvicorn[standard]==0.30.1
+python-multipart==0.0.9
+
+# Database
+sqlmodel==0.0.19
+
+# Environment
+python-dotenv==1.0.1
+
+# AI / Transcription
+
+# Use the latest faster-whisper — it supports av>=13 which has pre-built
+# binary wheels for macOS (no source compilation needed).
+faster-whisper>=1.1.0
+openai>=1.35.3
+
+# Audio loading (used to pass numpy arrays to Whisper, bypassing av file-decode)
+soundfile==0.12.1
+numpy>=1.24.0
+
+# Note: ffmpeg-python removed — we call FFmpeg via subprocess directly.
